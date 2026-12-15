@@ -1,7 +1,48 @@
-document.querySelectorAll('[data-industry]').forEach(link=>link.addEventListener('click',()=>{document.getElementById('industry').value=link.dataset.industry;}));
-const cta=document.querySelector('.mobile-cta');
-const contact=document.getElementById('contact');
-if('IntersectionObserver' in window && cta && contact){new IntersectionObserver(([entry])=>cta.classList.toggle('hide',entry.isIntersecting),{threshold:0.05}).observe(contact);}
-const form=document.querySelector('form[name="business-inquiry"]');
-if(form){form.addEventListener('submit',event=>{if(location.protocol==='file:'||['localhost','127.0.0.1','0.0.0.0'].includes(location.hostname)||location.hostname.endsWith('github.io')){event.preventDefault();document.getElementById('form-status').textContent='미리보기에서는 상담 정보가 전송되지 않습니다. 실제 배포 및 폼 활성화 후 이용해 주세요.';}});}
-document.querySelectorAll('.work-image img').forEach(img=>img.addEventListener('error',()=>{img.style.display='none';img.parentElement.classList.add('image-unavailable');img.parentElement.setAttribute('aria-label',img.alt);}));
+(() => {
+  const form = document.querySelector('form[name="business-inquiry"]');
+  if (!form) return;
+  const steps = [...form.querySelectorAll('[data-step]')];
+  const next = document.getElementById('next-step'), prev = document.getElementById('prev-step'), submit = document.getElementById('submit-step');
+  const status = document.getElementById('form-status'), progress = document.querySelector('.progress');
+  let current = 0;
+  const show = (n, focus = true) => {
+    current = n;
+    steps.forEach((s,i) => { s.hidden = i !== n; });
+    document.getElementById('step-count').textContent = (n+1) + ' / 4';
+    document.getElementById('progress-fill').style.width = ((n+1)*25) + '%';
+    progress.setAttribute('aria-valuenow',String(n+1));
+    prev.hidden = n === 0;
+    next.hidden = n === steps.length-1;
+    submit.hidden = n !== steps.length-1;
+    status.textContent = '';
+    if (focus) steps[n].querySelector('legend').focus({preventScroll:true});
+  };
+  const validate = n => {
+    if(n===1 && !steps[n].querySelector('input:checked')) {status.textContent='필요한 업무를 한 가지 이상 선택해 주세요.';return false;}
+    for(const el of steps[n].querySelectorAll('input,textarea')) {
+      if(!el.checkValidity()) {status.textContent=n<3?'항목을 선택해 주세요.':'필수 항목과 입력 내용을 확인해 주세요.'; if(n===3) el.reportValidity(); else el.focus(); return false;}
+    }
+    return true;
+  };
+  // Validate one screen at a time, then all screens before actual submission.
+  form.noValidate = true;
+  next.addEventListener('click',()=> {if(validate(current)) show(current+1);});
+  prev.addEventListener('click',()=>show(current-1));
+  form.addEventListener('change',()=>{status.textContent='';});
+  form.addEventListener('submit',event=>{
+    if(current<steps.length-1){event.preventDefault();if(validate(current))show(current+1);return;}
+    for(let i=0;i<steps.length;i++){
+      if(i!==current)show(i,false);
+      if(!validate(i)){event.preventDefault();return;}
+    }
+    const host=location.hostname;
+    if(!['http:','https:'].includes(location.protocol)||['localhost','127.0.0.1','0.0.0.0'].includes(host)||host.endsWith('github.io')){
+      event.preventDefault();status.textContent='미리보기에서는 상담 정보가 전송되지 않습니다. 실제 배포 및 폼 활성화 후 이용할 수 있습니다.';
+    }
+  });
+  const query=new URLSearchParams(location.search);
+  ['utm_source','utm_medium','utm_campaign'].forEach(key=>{const input=form.elements.namedItem(key);if(input) input.value=(query.get(key)||'').slice(0,120);});
+  const cta=document.querySelector('.mobile-cta'),contact=document.getElementById('contact');
+  if(cta&&contact&&'IntersectionObserver'in window){new IntersectionObserver(([entry])=>cta.classList.toggle('hide',entry.isIntersecting),{threshold:.05}).observe(contact);}
+  show(0,false);
+})();
