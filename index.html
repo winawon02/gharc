@@ -88,16 +88,35 @@
   <form class="form" name="business-inquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="business-inquiry"><p class="honeypot"><label>작성하지 마세요<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
     <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
-    <div class="form-top"><b>기업 상담 신청</b><span id="step-count">1 / 2</span></div><div class="progress" role="progressbar" aria-label="상담 신청 진행률" aria-valuemin="0" aria-valuemax="2" aria-valuenow="1"><div id="progress-fill"></div></div>
-    <fieldset class="form-step" data-step="0"><legend tabindex="-1">기업 정보를 알려주세요</legend><p class="step-desc">남겨주신 연락처로 상담을 안내드립니다.</p><div class="input-grid"><label>기업명 <span>*</span><input name="company" autocomplete="organization" placeholder="기업 또는 병의원명" required maxlength="100"></label><label>담당자명 <span>*</span><input name="name" autocomplete="name" placeholder="성함" required maxlength="60"></label></div><label class="contact-input">연락처 <span>*</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required maxlength="30"></label></fieldset>
-    <fieldset class="form-step" data-step="1" hidden><legend tabindex="-1">어떤 마케팅이 필요하신가요?</legend><p class="step-desc">선택 항목은 건너뛰셔도 상담할 수 있습니다.</p>
-      <div class="input-grid compact-inputs"><label>업종 (선택)<select name="industry"><option value="">선택 안 함</option><option value="제조사 / B2B">제조업 · 제조사</option><option value="병의원 / 의료기관">병의원 · 의료기관</option><option value="브랜드 / 유통">브랜드 · 유통사</option><option value="서비스업 / 기타">서비스업 · 기타</option></select></label><label>월 광고비 (선택)<select name="ad-budget"><option value="">선택 안 함</option><option value="현재 미집행">현재 광고 미집행</option><option value="100만원 미만">100만원 미만</option><option value="100~300만원">100~300만원</option><option value="300~500만원">300~500만원</option><option value="500만원 이상">500만원 이상</option><option value="미정 / 상담 희망">미정 · 상담 후 결정</option></select></label></div>
-      <fieldset class="service-choices"><legend>관심 업무 (선택 · 복수 선택 가능)</legend><div class="options compact-options"><label class="option"><input type="checkbox" name="services[]" value="브랜딩 및 디자인"><span>브랜딩 및 디자인</span><i></i></label><label class="option"><input type="checkbox" name="services[]" value="콘텐츠 제작"><span>콘텐츠 제작</span><i></i></label><label class="option"><input type="checkbox" name="services[]" value="랜딩페이지 및 웹 개발"><span>랜딩페이지 · 웹 개발</span><i></i></label><label class="option"><input type="checkbox" name="services[]" value="퍼포먼스 광고"><span>퍼포먼스 광고</span><i></i></label><label class="option"><input type="checkbox" name="services[]" value="통합 마케팅 관리"><span>통합 마케팅 관리</span><i></i></label></div></fieldset>
-      <label class="contact-input">문의 내용 (선택)<textarea name="message" rows="2" maxlength="1500" placeholder="궁금한 점을 남겨주세요 (환자 정보나 민감정보 제외)"></textarea></label>
+    <div class="form-top"><b>기업 상담 신청</b><span>약 30초 소요</span></div>
+    <fieldset class="form-step"><legend tabindex="-1">먼저 상담 가능 여부를 확인해 보세요</legend>
+      <p class="step-desc">간단한 연락처만 남겨주시면 담당자가 상담을 안내드립니다.</p>
+      <div class="input-grid">
+        <label>기업명 <span>*</span><input name="company" autocomplete="organization" placeholder="기업 또는 병의원명" required maxlength="100"></label>
+        <label>담당자명 <span>*</span><input name="name" autocomplete="name" placeholder="성함" required maxlength="60"></label>
+      </div>
+      <label class="contact-input">연락처 <span>*</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required maxlength="30"></label>
+      <details class="optional-inquiry">
+        <summary>상담에 도움이 될 정보 추가하기 <span>(선택)</span></summary>
+        <div class="input-grid compact-inputs">
+          <label>업종 (선택)<select name="industry"><option value="">선택 안 함</option><option value="제조사 / B2B">제조업 · 제조사</option><option value="병의원 / 의료기관">병의원 · 의료기관</option><option value="브랜드 / 유통">브랜드 · 유통사</option><option value="서비스업 / 기타">서비스업 · 기타</option></select></label>
+          <label>월 광고비 (선택)<select name="ad-budget"><option value="">선택 안 함</option><option value="현재 미집행">현재 광고 미집행</option><option value="100만원 미만">100만원 미만</option><option value="100~300만원">100~300만원</option><option value="300~500만원">300~500만원</option><option value="500만원 이상">500만원 이상</option><option value="미정 / 상담 희망">미정 · 상담 후 결정</option></select></label>
+        </div>
+        <fieldset class="service-choices"><legend>관심 업무 (선택 · 복수 선택 가능)</legend><div class="options compact-options">
+          <label class="option"><input type="checkbox" name="services[]" value="브랜딩 및 디자인"><span>브랜딩 및 디자인</span><i></i></label>
+          <label class="option"><input type="checkbox" name="services[]" value="콘텐츠 제작"><span>콘텐츠 제작</span><i></i></label>
+          <label class="option"><input type="checkbox" name="services[]" value="랜딩페이지 및 웹 개발"><span>랜딩페이지 · 웹 개발</span><i></i></label>
+          <label class="option"><input type="checkbox" name="services[]" value="퍼포먼스 광고"><span>퍼포먼스 광고</span><i></i></label>
+          <label class="option"><input type="checkbox" name="services[]" value="통합 마케팅 관리"><span>통합 마케팅 관리</span><i></i></label>
+        </div></fieldset>
+        <label class="contact-input">문의 내용 (선택)<textarea name="message" rows="2" maxlength="1500" placeholder="궁금한 점을 남겨주세요 (민감정보 제외)"></textarea></label>
+      </details>
       <details class="privacy"><summary>개인정보 수집·이용 안내</summary><p>수집 주체: 지에이치아크 주식회사. 목적: 기업 상담 및 연락. 필수 정보: 기업명, 담당자명, 연락처. 선택 정보: 업종, 관심 업무, 광고비 범위, 문의 내용. 유입 경로 식별 정보는 광고 성과 분석에 활용될 수 있습니다. 보유 기간: 상담 종료 후 3개월 이내 파기(법령상 보존 의무 제외). 동의를 거부할 수 있으며 필수 정보 미동의 시 상담이 제한됩니다. 실제 공개 전 위탁 및 국외 이전 관련 고지 사항을 확정합니다.</p></details>
       <label class="consent"><input type="checkbox" name="privacy-consent" value="동의" required><span>개인정보 수집 및 이용에 동의합니다 (필수)</span></label>
     </fieldset>
-    <p class="form-status" id="form-status" aria-live="polite"></p><div class="form-actions"><button type="button" id="prev-step" class="button secondary" hidden>이전</button><button type="button" class="button full" id="next-step">다음 <span aria-hidden="true">→</span></button><button type="submit" class="button full" id="submit-step" hidden>상담 신청하기 <span aria-hidden="true">→</span></button></div>
+    <p class="form-status" id="form-status" aria-live="polite"></p>
+    <div class="form-actions"><button type="submit" class="button full" id="submit-step">무료 상담 신청하기 <span aria-hidden="true">→</span></button></div>
+    <p class="form-subnote">상담 신청만으로 계약이나 결제가 진행되지 않습니다.</p>
     <noscript><p>상담 신청을 이용하려면 JavaScript를 활성화해 주세요.</p></noscript>
   </form>
 </div></section>
