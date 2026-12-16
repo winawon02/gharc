@@ -37,3 +37,40 @@
 .form :focus-visible{outline-color:#316ff4}
 @media(max-width:650px){.contact-grid{gap:26px}.contact-heading h2{font-size:clamp(28px,7.7vw,35px);letter-spacing:-.055em}.contact .form{padding:22px 19px;border-radius:17px}.form-step legend{font-size:22px}.option{padding:13px 12px;min-height:50px}.form-actions{margin-top:19px}.input-grid{gap:0}}
 @media(max-width:350px){.contact .form{padding:18px 15px}}
+
+/* Verified experience and company information */
+.proof{border-top:1px solid #ffffff0b;padding:48px 0 54px;background:#0b0d11}
+.proof-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:20px}
+.proof-heading h2{font-size:23px;letter-spacing:-.045em;font-weight:720}
+.proof-heading p{font-size:14px;color:#9da6b7}
+.proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.proof-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;padding:25px 24px;background:#131722;border:1px solid #293345;border-radius:13px;color:var(--text)}
+.proof-label{width:100%;display:flex;justify-content:space-between;gap:6px;color:#a0aabe;font-size:13px;font-weight:600}
+.proof-value{font-size:clamp(32px,4vw,47px);font-weight:800;letter-spacing:-.065em;color:#9bb8ff;font-variant-numeric:tabular-nums;line-height:1.25}
+.proof-value span{font-size:.62em;margin-left:2px}
+.proof-class{font-size:clamp(26px,3.5vw,39px);letter-spacing:-.055em;color:#f2f5fc}
+.proof-caption{color:#c0c9d9;font-size:14px;font-weight:600}
+.proof-education{transition:background .2s,border-color .2s}
+.proof-education:hover{background:#1a2336;border-color:#648df0}
+.proof-note{margin-top:13px;color:#8993a5;font-size:12px;line-height:1.6}
+.site-footer{background:#08090b;border-top:1px solid #252a35}
+.footer-main{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:36px;padding:49px 0 36px}
+.footer-brand .wordmark{font-size:25px}
+.footer-brand p{margin-top:17px;color:#a4aebf;font-size:14px;line-height:1.65}
+.footer-mail{display:inline-flex;align-items:center;gap:7px;color:#a9bfff;font-size:14px;font-weight:650;margin-top:16px;overflow-wrap:anywhere}
+.footer-mail:hover,.footer-nav a:hover{color:#fff}
+.footer-nav{display:flex;flex-direction:column;gap:11px}
+.footer-nav h3{font-size:14px;font-weight:750;letter-spacing:-.025em;color:#e6ebf5;margin-bottom:5px}
+.footer-nav a{display:inline-flex;align-items:baseline;gap:6px;width:fit-content;color:#a6afbf;font-size:14px;line-height:1.35}
+.footer-nav a span{font-size:11px;color:#8497c1}
+.footer-legal{border-top:1px solid #252a35;padding:24px 0 34px;display:flex;justify-content:space-between;align-items:flex-end;gap:22px}
+.footer-legal-info{min-width:0}
+.footer-legal-info strong{font-size:13px;color:#c4cbd8;font-weight:650}
+.footer-legal dl{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0}
+.footer-legal dl div{display:flex;gap:7px;min-width:0;font-size:12px;line-height:1.65}
+.footer-legal dt{color:#8c98ab;flex:none}
+.footer-legal dd{color:#a1aab9;margin:0;overflow-wrap:anywhere;min-width:0}
+.footer-legal .footer-address{flex-basis:100%}
+.footer-copyright{font-size:11px;color:#808c9f;white-space:nowrap}
+@media(max-width:900px){.proof-card{padding:20px 16px}.proof-heading{align-items:flex-start}.footer-main{gap:25px}}
+@media(max-width:650px){.proof{padding:32px 0 38px}.proof-heading{flex-direction:column;gap:7px;margin-bottom:16px}.proof-heading h2{font-size:20px}.proof-heading p{font-size:13px}.proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.proof-card{padding:17px 12px}.proof-label{font-size:11px}.proof-value{font-size:35px}.proof-class{font-size:29px}.proof-caption{font-size:12px}.proof-education{grid-column:1/-1;padding:17px 15px}.proof-note{font-size:11px}.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 21px;padding:34px 0 28px}.footer-brand{grid-column:1/-1}.footer-brand p{margin-top:13px}.footer-nav{gap:12px}.footer-legal{flex-direction:column;align-items:flex-start;gap:16px;padding:21px 0 93px}.footer-copyright{white-space:normal}}
