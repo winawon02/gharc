@@ -74,3 +74,78 @@
 .footer-copyright{font-size:11px;color:#808c9f;white-space:nowrap}
 @media(max-width:900px){.proof-card{padding:20px 16px}.proof-heading{align-items:flex-start}.footer-main{gap:25px}}
 @media(max-width:650px){.proof{padding:32px 0 38px}.proof-heading{flex-direction:column;gap:7px;margin-bottom:16px}.proof-heading h2{font-size:20px}.proof-heading p{font-size:13px}.proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.proof-card{padding:17px 12px}.proof-label{font-size:11px}.proof-value{font-size:35px}.proof-class{font-size:29px}.proof-caption{font-size:12px}.proof-education{grid-column:1/-1;padding:17px 15px}.proof-note{font-size:11px}.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px 21px;padding:34px 0 28px}.footer-brand{grid-column:1/-1}.footer-brand p{margin-top:13px}.footer-nav{gap:12px}.footer-legal{flex-direction:column;align-items:flex-start;gap:16px;padding:21px 0 93px}.footer-copyright{white-space:normal}}
+
+/* Sales-led landing: concise pitch, verified brand assets, compact two-step consultation */
+.hero{padding:84px 0 82px}
+.hero h1{font-size:clamp(45px,6.65vw,84px);margin:22px 0 21px}
+.hero-sub{font-size:20px;line-height:1.65}
+.hero-price{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;column-gap:9px;row-gap:0;margin-top:23px;color:#d9e3f6}
+.hero-price>span{font-size:18px;font-weight:650}.hero-price strong{font-size:40px;font-weight:820;letter-spacing:-.06em;line-height:1.15;color:#fff}
+.hero-price small{font-size:12px;color:#9ba8bf;flex-basis:100%;margin-top:5px}
+.hero-actions{margin-top:27px}
+.brand-section{padding:34px 0;border-block:1px solid #ffffff12;background:#0b0e13}
+.brand-section h2{font-size:16px;text-align:center;font-weight:650;letter-spacing:-.025em;color:#9ea8b9;margin-bottom:22px}
+.brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;max-width:960px;margin-inline:auto}
+.brand-logo{display:flex;align-items:center;justify-content:center;min-width:0;padding:10px 24px;border-right:1px solid #ffffff12;min-height:76px}
+.brand-logo:last-child{border-right:0}
+.brand-logo img{display:block;width:auto;max-width:100%;height:auto;max-height:38px;object-fit:contain;filter:brightness(0) invert(1);opacity:.89}
+.brand-logo-wide img{max-width:190px;width:100%;max-height:34px}
+.brand-name{font-size:clamp(18px,2.05vw,25px);font-weight:740;letter-spacing:.035em;color:#e8edf6;white-space:nowrap}
+.proof{padding:36px 0 47px;background:#0b0e13;border-top:0}.proof-heading{margin-bottom:16px}.proof-heading h2{font-size:19px}
+.proof-card{padding:17px 20px;background:#111722;border-color:#253044;min-height:115px;justify-content:center}
+.proof-value{font-size:clamp(32px,3.35vw,44px)}.proof-class{font-size:clamp(24px,2.7vw,34px)}
+.proof-value .proof-arrow{font-size:14px;color:#8aaaff;margin-left:6px;vertical-align:middle}
+.proof-note{color:#9aa6b8;font-size:12px}
+.section{padding:76px 0}
+.section-heading{margin-bottom:27px}
+.section-heading h2{font-size:clamp(32px,4.25vw,50px);margin:0 0 12px}
+.section-heading p{font-size:17px}
+.services{background:radial-gradient(ellipse at 70% 40%,#16234244,transparent 72%),#0a0d12}
+.capability-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.capability{padding:25px 26px 23px;background:linear-gradient(145deg,#141a25,#101319);border:1px solid #2a3548;border-radius:13px;min-width:0}
+.capability-kicker{font-size:11px;letter-spacing:.10em;font-weight:750;color:#9db8ff}
+.capability h3{font-size:24px;margin:8px 0 9px}.capability p{color:#b0b9c9;font-size:15px;line-height:1.6}
+.capability-tags{font-size:13px;color:#91a3c3;margin-top:17px}
+.pricing{background:#0a0d14}
+.price-card.compact-price{max-width:900px;display:grid;grid-template-columns:1fr 1fr;gap:17px 30px;align-items:center;padding:28px 30px; text-align:left}
+.price-left{min-width:0}.price-left .plan-label{margin:0 0 12px}
+.compact-price .price-amount{margin:7px 0 3px;justify-content:flex-start;gap:5px}
+.compact-price .price-amount strong{font-size:clamp(38px,4.7vw,60px);line-height:1.1;white-space:nowrap}
+.compact-price .price-tax{margin-top:6px;text-align:left;font-size:13px}
+.compact-price .price-right{border-left:1px solid #323d51;padding-left:26px}
+.compact-price .price-list{margin:0 0 15px;padding:0}
+.compact-price .price-list li{font-size:14px;margin:0 0 6px}
+.compact-price .price-note{grid-column:1/-1;border-top:1px solid #303949;padding-top:13px;margin:0;text-align:left;font-size:12px;color:#a4adbd}
+.partner-note{margin-top:14px}
+.approach-inline{display:flex;align-items:center;justify-content:center;gap:25px;max-width:720px;margin:28px auto 0;padding:18px 20px;border-top:1px solid #ffffff15}
+.approach-inline>div{display:grid;gap:4px;text-align:center;flex:1}.approach-inline b{font-size:17px;color:#e7eeff}.approach-inline>div span{font-size:13px;color:#a5b1c5}.approach-arrow{color:#7f9dd7;flex:none}
+.faq{padding:60px 0}.faq details{padding-block:14px}
+.contact-grid{gap:24px}.contact .form{max-width:650px}
+.form-step label.contact-input,.form-step .input-grid label{display:block;color:#394454;font-size:14px;font-weight:650;margin-bottom:14px}
+.form-step label.contact-input>input,.form-step label.contact-input>textarea{display:block;width:100%;margin-top:7px}
+.form-step input:not([type=checkbox]):not([type=radio]):not([type=hidden]),.form-step textarea,.form-step select{max-width:100%;font:inherit}
+.form-step select{display:block;width:100%;margin-top:7px;color:#191f28;background:#f7f9fc;border:1px solid #d7dee9;border-radius:9px;padding:12px 34px 12px 12px;min-height:48px}
+.form-step select:focus{border-color:#316ff4;outline:2px solid #316ff455;outline-offset:1px}
+.form-step legend{overflow-wrap:break-word}.form-step .service-choices{min-width:0;border:0;padding:0;margin:0 0 15px}
+.form-step .service-choices legend{font-size:14px;letter-spacing:-.02em;font-weight:650;color:#394454;margin-bottom:8px;padding:0;line-height:1.4}
+.compact-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.compact-options .option{min-height:44px;padding:10px 11px;font-size:13px;gap:8px;line-height:1.4}
+.compact-options .option:last-child{grid-column:1/-1}
+.compact-options .option i{width:17px;height:17px;flex:none}
+.compact-options .option:has(input:checked) i:after{font-size:11px;line-height:15px}
+.contact .form textarea{resize:vertical}
+.footer-main{padding-top:39px}
+@media(max-width:900px){.hero{padding:69px 0 64px}.section{padding:65px 0}.brand-logo{padding:10px 17px}.brand-logo-wide img{max-width:160px}.price-card.compact-price{gap:15px 20px;padding:25px 22px}.compact-price .price-right{padding-left:19px}}
+@media(max-width:650px){
+  .hero{padding:55px 0 49px}.hero h1{font-size:clamp(35px,9.2vw,48px);margin:20px 0 17px}.hero-sub{font-size:16px;line-height:1.65}.hero-price{margin-top:19px;column-gap:7px}.hero-price strong{font-size:34px}.hero-price>span{font-size:15px}.hero-price small{font-size:11px}.hero-actions{margin-top:23px;gap:12px}
+  .brand-section{padding:25px 0}.brand-section h2{font-size:14px;margin-bottom:13px}.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-logo{padding:13px 14px;min-height:58px}.brand-logo:nth-child(2){border-right:0}.brand-logo:nth-child(n+3){border-top:1px solid #ffffff12}.brand-logo img{max-height:29px;max-width:100%}.brand-logo-wide img{max-width:139px;max-height:24px}.brand-name{font-size:18px;letter-spacing:.02em}
+  .proof{padding:27px 0 33px}.proof-heading{margin-bottom:12px}.proof-heading h2{font-size:18px}.proof-card{min-height:92px;padding:14px 12px}.proof-value{font-size:34px}.proof-class{font-size:25px}.proof-education{min-height:80px}.proof-note{font-size:11px}
+  .section{padding:49px 0}.section-heading{margin-bottom:21px}.section-heading h2{font-size:32px;line-height:1.2}.section-heading p{font-size:15px;line-height:1.6}
+  .capability-grid{grid-template-columns:1fr;gap:8px}.capability{padding:17px 17px 16px;border-radius:11px}.capability-kicker{font-size:10px}.capability h3{font-size:22px;margin:6px 0}.capability p{font-size:14px}.capability-tags{font-size:12px;margin-top:9px}
+  .price-card.compact-price{grid-template-columns:1fr;gap:16px;padding:21px 19px}.compact-price .price-right{border-left:0;border-top:1px solid #303949;padding:14px 0 0}.compact-price .price-amount strong{font-size:clamp(39px,11.5vw,56px)}.compact-price .price-note{font-size:11px}.compact-price .price-list li{font-size:13px}.partner-note{font-size:12px}
+  .approach-inline{gap:8px;margin:18px auto 0;padding:15px 0 0}.approach-inline b{font-size:15px}.approach-inline>div span{font-size:11px}.approach-arrow{font-size:12px}
+  .faq details{padding-block:13px}.contact-grid{gap:20px}.contact-heading{margin-bottom:0}.contact-heading h2{font-size:clamp(27px,7.6vw,35px)}.contact .form{padding:21px 17px}.progress{margin-bottom:23px}.form-step legend{font-size:22px}.form-step .input-grid{gap:0}
+  .form-step label.contact-input,.form-step .input-grid label{margin-bottom:11px}.compact-options .option{font-size:12px;padding:9px 8px;min-height:43px}.compact-options .option i{width:16px;height:16px}.compact-options .option:has(input:checked) i:after{line-height:14px}.form-step select{font-size:14px;min-height:44px}
+  .footer-main{padding-top:28px}
+}
+@media(max-width:350px){.hero h1{font-size:31px}.brand-logo{padding:12px 9px}.brand-name{font-size:16px}.compact-options{grid-template-columns:1fr}.compact-price .price-amount strong{font-size:37px}}
