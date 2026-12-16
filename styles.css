@@ -164,3 +164,24 @@
 .form-subnote{text-align:center;color:#aeb9c8;font-size:12px;margin-top:12px}
 .form-top span{font-size:13px}
 @media(max-width:650px){.optional-inquiry>summary{padding:11px 12px}.optional-inquiry>.input-grid,.optional-inquiry>.service-choices,.optional-inquiry>.contact-input{margin-left:11px;margin-right:11px}}
+
+/* Blue consultation card — single-screen inquiry */
+#contact .form{background:linear-gradient(145deg,#eaf2ff 0%,#dceaff 100%);border:1px solid #a8c6ff;color:#142c58;box-shadow:0 24px 80px #071b4866,0 0 0 5px #5689ff12;border-radius:24px;padding:36px;max-width:650px}
+#contact .form-top{padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid #b9cdef;color:#365b91}
+#contact .form-top b{color:#164aa8;font-size:14px;font-weight:800}
+#contact .form-top span{background:#d2e2ff;color:#2454a0;border-radius:20px;padding:5px 11px;font-size:12px;font-weight:650}
+#contact .form-step legend{color:#142c58;font-size:25px;font-weight:800;letter-spacing:-.055em}
+#contact .step-desc{color:#49638b;margin:10px 0 23px;line-height:1.65}
+#contact .form-step label.contact-input,#contact .input-grid label{color:#234573;font-size:14px;font-weight:700;margin-bottom:16px}
+#contact .form-step label:not(.consent)>span{color:#2864d4}
+#contact .form input:not([type=radio]):not([type=checkbox]):not([type=hidden]){background:#fff;border:1px solid #b0c6e9;border-radius:11px;color:#142c58;min-height:54px;padding:14px 15px;font-size:16px;margin-top:8px;box-shadow:0 2px 4px #183f7808}
+#contact .form input::placeholder{color:#7185a3}
+#contact .form input:focus{border-color:#2864e8;box-shadow:0 0 0 3px #2864e824}
+#contact .privacy{border-top:1px solid #bdcfee;padding-top:13px;margin:6px 0 12px}
+#contact .privacy summary,#contact .privacy p{color:#405e88}
+#contact .consent{color:#234573;font-size:13px}
+#contact .form-actions{margin-top:24px}
+#contact .form-actions .button{background:linear-gradient(110deg,#245cda,#1745b8);color:#fff;border:1px solid #1745b8;min-height:58px;border-radius:11px;font-size:17px;font-weight:750;box-shadow:0 8px 20px #1745b82b}
+#contact .form-actions .button:hover{background:#1644b8}
+#contact .form-subnote{color:#506a91;font-size:12px;margin-top:15px}
+@media(max-width:650px){#contact .form{padding:24px 20px;border-radius:19px}#contact .form-step legend{font-size:22px}#contact .form-top{margin-bottom:16px;padding-bottom:14px}#contact .input-grid{gap:0}#contact .form-actions .button{min-height:55px;font-size:16px}}
