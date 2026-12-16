@@ -149,3 +149,18 @@
   .footer-main{padding-top:28px}
 }
 @media(max-width:350px){.hero h1{font-size:31px}.brand-logo{padding:12px 9px}.brand-name{font-size:16px}.compact-options{grid-template-columns:1fr}.compact-price .price-amount strong{font-size:37px}}
+
+/* Sales consultation: one-screen lead capture; additional context is optional. */
+.optional-inquiry{margin:8px 0 16px;border:1px solid #d6dfed;border-radius:10px;background:#f7f9fc;color:#293345;overflow:hidden}
+.optional-inquiry>summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.optional-inquiry>summary::-webkit-details-marker{display:none}
+.optional-inquiry>summary::after{content:"+";font-size:21px;line-height:1;color:#316ff4}
+.optional-inquiry[open]>summary::after{content:"−"}
+.optional-inquiry>summary span{margin-left:auto;font-size:12px;font-weight:500;color:#65738b}
+.optional-inquiry[open]{padding-bottom:14px}
+.optional-inquiry[open]>summary{border-bottom:1px solid #d6dfed;margin-bottom:14px}
+.optional-inquiry>.input-grid,.optional-inquiry>.service-choices,.optional-inquiry>.contact-input{margin-left:14px;margin-right:14px}
+.optional-inquiry .option{background:#fff}
+.form-subnote{text-align:center;color:#aeb9c8;font-size:12px;margin-top:12px}
+.form-top span{font-size:13px}
+@media(max-width:650px){.optional-inquiry>summary{padding:11px 12px}.optional-inquiry>.input-grid,.optional-inquiry>.service-choices,.optional-inquiry>.contact-input{margin-left:11px;margin-right:11px}}
