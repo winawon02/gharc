@@ -18,9 +18,9 @@
     if (focus) steps[n].querySelector('legend').focus({preventScroll:true});
   };
   const validate = n => {
-    if(n===1 && !steps[n].querySelector('input:checked')) {status.textContent='필요한 업무를 한 가지 이상 선택해 주세요.';return false;}
+    if(n===1 && !steps[n].querySelector('input:checked')) {status.textContent='필요한 업무를 한 가지 이상 선택해 주세요';return false;}
     for(const el of steps[n].querySelectorAll('input,textarea')) {
-      if(!el.checkValidity()) {status.textContent=n<3?'항목을 선택해 주세요.':'필수 항목과 입력 내용을 확인해 주세요.'; if(n===3) el.reportValidity(); else el.focus(); return false;}
+      if(!el.checkValidity()) {status.textContent=n<3?'항목을 선택해 주세요':'필수 항목과 입력 내용을 확인해 주세요'; if(n===3) el.reportValidity(); else el.focus(); return false;}
     }
     return true;
   };
@@ -37,7 +37,7 @@
     }
     const host=location.hostname;
     if(!['http:','https:'].includes(location.protocol)||['localhost','127.0.0.1','0.0.0.0'].includes(host)||host.endsWith('github.io')){
-      event.preventDefault();status.textContent='미리보기에서는 상담 정보가 전송되지 않습니다. 실제 배포 및 폼 활성화 후 이용할 수 있습니다.';
+      event.preventDefault();status.textContent='미리보기에서는 상담 정보가 전송되지 않으며 실제 배포 및 폼 활성화 후 이용할 수 있습니다';
     }
   });
   const query=new URLSearchParams(location.search);
